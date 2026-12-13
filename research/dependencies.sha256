@@ -1,0 +1,8 @@
+f54ff7e3e832e646cdd3f457ae10220ea4aabeb5a3564373d073746bee5720f0  paddleocrnet/2.0.4/paddleocrnet.2.0.4.nupkg
+439e4440cfe6fd7b86b3db013ffa1ef4ba054f03ed60cee38750cc9dbff9bf7f  paddleocrnet/2.0.4/lib/net10.0/PaddleOcrNet.dll
+4388df71d6a77371ce0ec94d70cc6038f5b53f048ea29a5c3da10f17ad393ff2  microsoft.ml.onnxruntime.managed/1.27.0/lib/net8.0/Microsoft.ML.OnnxRuntime.dll
+e96565bc1139fd136327c449b11d210da79acbe2aed53d959224815b4e448fac  microsoft.ml.onnxruntime/1.27.0/runtimes/osx-arm64/native/libonnxruntime.dylib
+9d96dc759fdb54cbc3c26ee65cfd78ff32e3745f418119cc0811e63d3f29ecb9  system.numerics.tensors/9.0.0/lib/net9.0/System.Numerics.Tensors.dll
+f480717b8c4ab6bc9807d40b18704551e10b81ba598cb6d80b3d25f12aa02f34  easyimagesharp/1.0.1/lib/net10.0/EasyImageSharp.dll
+e9bf01e01f494ef6072cd46c792ed4f3004288a92b1e98c1f44931e558b8a5d0  clipper2/2.0.0/lib/netstandard2.0/Clipper2Lib.dll
+a596d9f7a0d71f52593aefe794139c1327e2c7901731e9c2f9d564992d81c8aa  docnet.core/2.6.0/lib/netstandard2.0/Docnet.Core.dll
